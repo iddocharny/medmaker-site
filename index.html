@@ -13,8 +13,11 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#E6F3EF}
-h1{margin:0;width:min(74vw,560px)}svg{display:block;width:100%;height:auto}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center}
+h1{margin:0;width:min(74vw,560px);background:#E6F3EF;box-shadow:0 0 26px 30px #E6F3EF}svg{display:block;width:100%;height:auto}
+body{--u:80px;--gx:calc(50vw + min(74vw,560px)*0.45208);--gy:calc(50vh + min(74vw,560px)*-0.04338);background-color:#E6F3EF;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 80'%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='0'%3E%3Cstop offset='.8' stop-color='%23E6F3EF'/%3E%3Cstop offset='1' stop-color='%23E6F3EF' stop-opacity='0'/%3E%3C/linearGradient%3E%3Crect width='64' height='80' fill='url%28%23g%29'/%3E%3Cpath d='M0 0h21M0 8h13M0 16h13M0 24h13M0 32h13M0 40h30M0 48h13M0 56h13M0 64h13M0 72h13M0 80h21' stroke='%237FA79B' stroke-width='1.5'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 80'%3E%3ClinearGradient id='g' x1='1' x2='0' y1='0' y2='0'%3E%3Cstop offset='.8' stop-color='%23E6F3EF'/%3E%3Cstop offset='1' stop-color='%23E6F3EF' stop-opacity='0'/%3E%3C/linearGradient%3E%3Crect width='64' height='80' fill='url%28%23g%29'/%3E%3Cpath d='M64 0h-21M64 8h-13M64 16h-13M64 24h-13M64 32h-13M64 40h-30M64 48h-13M64 56h-13M64 64h-13M64 72h-13M64 80h-21' stroke='%237FA79B' stroke-width='1.5'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cpath d='M37 32.5a.5 .5 0 0 1 .5-.5h5a.5 .5 0 0 1 .5 .5V37h4.5a.5 .5 0 0 1 .5 .5v5a.5 .5 0 0 1-.5 .5H43v4.5a.5 .5 0 0 1-.5 .5h-5a.5 .5 0 0 1-.5-.5V43h-4.5a.5 .5 0 0 1-.5-.5v-5a.5 .5 0 0 1 .5-.5H37z' fill='%23B9DACF'/%3E%3C/svg%3E");background-size:calc(var(--u)*.8) var(--u),calc(var(--u)*.8) var(--u),var(--u) var(--u);background-position:0 calc(var(--gy) - var(--u)/2),100% calc(var(--gy) - var(--u)/2),calc(var(--gx) - var(--u)/2) calc(var(--gy) - var(--u)/2);background-repeat:repeat-y,repeat-y,repeat}
+@supports(height:100svh){body{--gy:calc(50svh + min(74vw,560px)*-0.04338)}}
+@media(max-width:600px){body{--u:60px}h1{box-shadow:0 0 8px 8px #E6F3EF}}
 </style>
 </head>
 <body>
